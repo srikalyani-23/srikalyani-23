@@ -13,12 +13,15 @@ Final-year B.Tech Information Technology student passionate about transforming r
 
 
 Project	Focus Area	Tech Stack	Key Highlights
-Customer Churn Prediction & Retention Analytics
-	Predictive Analytics & BI	SQL, Python, Scikit-learn, SHAP, Power BI	Built cross-validated Random Forest (0.81 ROC-AUC), extracted churn drivers via SHAP, and designed a Power BI retention dashboard.
-Olist E-Commerce Growth & Delivery Analytics
-	Relational SQL & Operations BI	SQL, Python, Power BI, Pandas	Analyzed 99,441+ orders (R$13.22M revenue, R$137.04 AOV); diagnosed an 8.11% late delivery rate impacting customer reviews.
-E-Commerce Data Engineering & GenAI Pipeline
-	ETL Automation & GenAI	PySpark, SQL, Microsoft Fabric, FastAPI, GenAI	Automated multi-source ETL into a Star Schema Lakehouse with a FastAPI + GenAI natural language query layer.
+**Customer Churn Prediction & Retention Analytics**
+	Predictive Analytics & BI	SQL, Python, Scikit-learn, SHAP, Power BI	
+	Built cross-validated Random Forest (0.81 ROC-AUC), extracted churn drivers via SHAP, and designed a Power BI retention dashboard.
+**Olist E-Commerce Growth & Delivery Analytics**
+	Relational SQL & Operations BI	SQL, Python, Power BI, Pandas	
+	Analyzed 99,441+ orders (R$13.22M revenue, R$137.04 AOV); diagnosed an 8.11% late delivery rate impacting customer reviews.
+**E-Commerce Data Engineering & GenAI Pipeline**
+	ETL Automation & GenAI	PySpark, SQL, Microsoft Fabric, FastAPI, GenAI	
+	Automated multi-source ETL into a Star Schema Lakehouse with a FastAPI + GenAI natural language query layer.
 
 📌 Featured Data & Engineering ProjectsExport to Sheets
 
