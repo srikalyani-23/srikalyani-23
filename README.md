@@ -169,9 +169,9 @@ I'm a final-year **B.Tech Information Technology student at Ajay Kumar Garg Engi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=srikalyani-23&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=srikalyani-23&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srikalyani-23&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=srikalyani-23&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <img src="https://streak-stats.demolab.com?user=srikalyani-23&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
