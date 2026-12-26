@@ -15,7 +15,7 @@
 kalyani = {
     "education": "B.Tech IT, Ajay Kumar Garg Engineering College (2023–2027)",
     "certification": "Microsoft Fabric Data Engineer Associate (DP-700)",
-    "i_build": ["data pipelines", "predictive insights", "BI dashboards"],
+    "i_build": [ "BI dashboards","data pipelines", "predictive insights"],
 }
 ```
  
