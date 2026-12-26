@@ -4,7 +4,7 @@
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=600&lines=Data+Analyst+%26+Analytics+Engineer;Raw+data+%E2%86%92+pipelines+%E2%86%92+insights;Microsoft+Certified%3A+DP-700" alt="Data Analyst and Analytics Engineer"/>
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white)](https://www.linkedin.com/in/kalyani-srivastava/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sri.kalyani272@gmail.com)
  
 </div>
@@ -15,56 +15,9 @@
 kalyani = {
     "education": "B.Tech IT, Ajay Kumar Garg Engineering College (2023–2027)",
     "certification": "Microsoft Fabric Data Engineer Associate (DP-700)",
-    "i_build": [ "BI dashboards","data pipelines", "predictive insights"],
+    "i_build": ["data pipelines", "predictive insights", "BI dashboards"],
 }
 ```
- 
-## 🔄 How I Work
- 
-```mermaid
-flowchart LR
-    A[Raw data] --> B[Clean & model] --> C[Analyse & predict] --> D[Dashboard] --> E[Decision]
-```
- 
-## 🚀 Featured Projects
-*Click a project to expand* 👇
- 
-<details>
-<summary><b>📉 Customer Churn Prediction & Retention Analytics</b></summary>
-<br>
- 
-- **Question:** Which customers are likely to leave, and why?
-- **Approach:** Cross-validated Random Forest, SHAP for churn drivers, Power BI retention dashboard
-- **Result:** 0.81 ROC-AUC
-- **Stack:** `SQL` `Python` `Scikit-learn` `SHAP` `Power BI`
- 
-[View repository →](https://github.com/srikalyani-23/Customer-Churn-analysis)
-</details>
- 
-<details>
-<summary><b>📦 Olist E-Commerce Growth & Delivery Analytics</b></summary>
-<br>
- 
-- **Question:** How is the business growing, and does late delivery hurt reviews?
-- **Scale:** 99,441+ orders, R$13.22M revenue, R$137.04 AOV
-- **Finding:** 8.11% late delivery rate, with an impact on customer reviews
-- **Stack:** `SQL` `Python` `Pandas` `Power BI`
- 
-[View repository →](https://github.com/srikalyani-23/Olist-E-commerce-Growth-and-Delivery-Impact-Analytics)
-</details>
- 
-<details>
-<summary><b>🤖 E-Commerce Data Engineering & GenAI Pipeline</b></summary>
-<br>
- 
-- **Goal:** Ask questions about sales data in plain English
-- **Approach:** Automated multi-source ETL into a star schema Lakehouse, with a FastAPI + GenAI query layer
-- **Stack:** `PySpark` `SQL` `Microsoft Fabric` `FastAPI` `GenAI`
- 
-[View repository →](https://github.com/srikalyani-23/ecommerce-genai-analytics)
-</details>
- 
-➕ Also see: [Hospital ER Dashboard](https://github.com/srikalyani-23/hospital-ER-dashboard)
  
 ## 🧰 Toolkit
  
@@ -96,6 +49,67 @@ flowchart LR
  
 CTEs, window functions, joins · EDA, root cause analysis · DAX, Power Query, data modelling · Lakehouse architecture, ETL pipelines · REST APIs, natural language querying
 </details>
+ 
+## 🚀 Featured Projects
+| Project | Focus | Headline |
+|:--|:--|:--:|
+| 📉 [Churn & Retention](https://github.com/srikalyani-23/Customer-Churn-analysis) | Predictive analytics | ![ROC-AUC](https://img.shields.io/badge/ROC--AUC-0.81-2ea44f?style=flat-square) |
+| 📦 [Olist Growth & Delivery](https://github.com/srikalyani-23/Olist-E-commerce-Growth-and-Delivery-Impact-Analytics) | Business analytics | ![Orders](https://img.shields.io/badge/Orders-99K%2B-1f6feb?style=flat-square) |
+| 🤖 [Pipeline & GenAI](https://github.com/srikalyani-23/ecommerce-genai-analytics) | Data engineering | ![Query](https://img.shields.io/badge/Query-Plain_English-8957e5?style=flat-square) |
+ 
+*Click a project to see how it works* 👇
+ 
+<details>
+<summary><b>📉 Customer Churn Prediction & Retention Analytics</b></summary>
+<br>
+ 
+- **Question:** Which customers are likely to leave, and why?
+- **Approach:** Cross-validated Random Forest, SHAP for churn drivers, Power BI retention dashboard
+- **Result:** 0.81 ROC-AUC
+- **Stack:** `SQL` `Python` `Scikit-learn` `SHAP` `Power BI`
+ 
+```mermaid
+flowchart LR
+    A[Customer data] --> B[Random Forest] --> C[SHAP drivers] --> D[Power BI retention view]
+```
+ 
+[View repository →](https://github.com/srikalyani-23/Customer-Churn-analysis)
+</details>
+ 
+<details>
+<summary><b>📦 Olist E-Commerce Growth & Delivery Analytics</b></summary>
+<br>
+ 
+- **Question:** How is the business growing, and does late delivery hurt reviews?
+- **Scale:** 99,441+ orders, R$13.22M revenue, R$137.04 AOV
+- **Finding:** 8.11% late delivery rate, with an impact on customer reviews
+- **Stack:** `SQL` `Python` `Pandas` `Power BI`
+ 
+```mermaid
+flowchart LR
+    A[Order data] --> B[SQL + Pandas] --> C[Growth & delivery KPIs] --> D[Power BI]
+```
+ 
+[View repository →](https://github.com/srikalyani-23/Olist-E-commerce-Growth-and-Delivery-Impact-Analytics)
+</details>
+ 
+<details>
+<summary><b>🤖 E-Commerce Data Engineering & GenAI Pipeline</b></summary>
+<br>
+ 
+- **Goal:** Ask questions about sales data in plain English
+- **Approach:** Automated multi-source ETL into a star schema Lakehouse, with a FastAPI + GenAI query layer
+- **Stack:** `PySpark` `SQL` `Microsoft Fabric` `FastAPI` `GenAI`
+ 
+```mermaid
+flowchart LR
+    A[Multiple sources] --> B[ETL] --> C[(Star schema Lakehouse)] --> D[FastAPI + GenAI] --> E[Plain-English answers]
+```
+ 
+[View repository →](https://github.com/srikalyani-23/ecommerce-genai-analytics)
+</details>
+ 
+➕ Also see: [Hospital ER Dashboard](https://github.com/srikalyani-23/hospital-ER-dashboard)
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt=""/>
  
