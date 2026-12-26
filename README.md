@@ -4,7 +4,7 @@
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=600&lines=Data+Analyst+%26+Analytics+Engineer;Raw+data+%E2%86%92+pipelines+%E2%86%92+insights;Microsoft+Certified%3A+DP-700" alt="Data Analyst and Analytics Engineer"/>
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=logmein&logoColor=white)](https://www.linkedin.com/in/kalyani-srivastava/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sri.kalyani272@gmail.com)
  
 </div>
